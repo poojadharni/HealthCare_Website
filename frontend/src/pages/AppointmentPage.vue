@@ -39,16 +39,17 @@
 
                     <input type="email" placeholder="Email" class="bg-transparent px-3 py-2 placeholder-[#1F2B6C] focus:outline-none  sm:border-r" />
                     <input type="tel" placeholder="Phone" class="bg-transparent px-3 py-2 placeholder-[#1F2B6C] focus:outline-none " />
-
+ <select class="bg-transparent px-3 py-2 focus:outline-none ">
+                        <option>Department</option>
+                    </select>
+                     <select class="bg-transparent px-3 py-2 focus:outline-none  sm:border-r">
+                        <option>Doctor</option>
+                    </select>
                     <input type="text" placeholder="Date" onfocus="(this.type='date')" class="bg-transparent placeholder-[#1F2B6C] px-3 py-2 focus:outline-none  sm:border-r" />
                     <input type="text" placeholder="Time" onfocus="(this.type='time')" class="bg-transparent placeholder-[#1F2B6C] px-3 py-2 focus:outline-none " />
 
-                    <select class="bg-transparent px-3 py-2 focus:outline-none  sm:border-r">
-                        <option>Doctor</option>
-                    </select>
-                    <select class="bg-transparent px-3 py-2 focus:outline-none ">
-                        <option>Department</option>
-                    </select>
+                   
+                   
                 </div>
 
                 <!-- Message Box -->

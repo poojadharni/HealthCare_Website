@@ -26,6 +26,7 @@
             :src="doctor.image"
             alt="doctor"
             class="w-full h-64 object-cover"
+             loading="lazy"
           />
 
           <!-- Info Section -->

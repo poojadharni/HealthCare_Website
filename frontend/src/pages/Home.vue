@@ -6,7 +6,8 @@
     <!-- Content -->
     <div class="relative container mx-auto px-6 lg:px-20 flex flex-col lg:flex-row items-center justify-between w-full">
         <!-- Left Side Text -->
-        <div class="max-w-lg text-center lg:text-left space-y-4 sm:space-y-6">
+        <div class="max-w-lg text-center lg:text-left space-y-4 sm:space-y-6 lg:ml-12 mx-auto mb-5">
+
             <p class="uppercase tracking-wider text-sky-600 font-bold text-[18px]">
                 Caring for Life
             </p>
@@ -14,38 +15,43 @@
                 Leading the Way <br />
                 in <span class="text-sky-600">Medical Excellence</span>
             </h1>
-            <button class="bg-sky-200 text-blue-900 px-5 sm:px-6 py-2 sm:py-3 rounded-full font-medium hover:bg-sky-300 transition text-sm sm:text-base">
-                Our Services
-            </button>
+           <RouterLink to="/services" class="bg-sky-200 text-blue-900 px-5 sm:px-6 py-2 sm:py-3 rounded-full font-medium hover:bg-sky-300 transition text-sm sm:text-base inline-block text-center">
+               Our Services
+            </RouterLink>
+
         </div>
     </div>
 </section>
 
 <!-- Cards Section (half inside banner, half outside) -->
 <div class="-mt-16 relative z-10 px-4 sm:px-6 lg:px-20">
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto">
-        <!-- Card 1 -->
-        <router-link to="/AppointmentPage">
-            <div class="bg-[#1F2B6C] text-white rounded-lg shadow-lg flex flex-col items-center justify-center p-6 space-y-3">
-                <i class="fas fa-calendar-alt text-[#BFD2F8] text-4xl"></i>
-                <p class="font-semibold text-sm sm:text-base">Book an Appointment</p>
-            </div>
-        </router-link>
-        <!-- Card 2 -->
-        <div class="bg-[#BFD2F8] text-blue-900 rounded-lg shadow-lg flex flex-col items-center justify-center p-6 space-y-3">
-            <i class="fas fa-phone text-[#1F2B6C] text-4xl"></i>
-            <p class="font-semibold text-sm sm:text-base">Find Doctors</p>
-        </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto">
+    
+    <!-- Card 1 -->
+    <router-link to="/AppointmentPage">
+      <div class="bg-[#1F2B6C] text-white rounded-lg shadow-lg flex flex-row items-center justify-between p-6">
+        <p class="font-semibold text-lg sm:text-base">Book an Appointment</p>
+        <i class="fas fa-calendar-alt text-[#BFD2F8] text-[40px]"></i>
+      </div>
+    </router-link>
 
-        <!-- Card 3 -->
-        <div class="bg-sky-500 text-white rounded-lg shadow-lg flex flex-col items-center justify-center p-6 space-y-3">
-            <!-- Emergency Call Icon -->
-            <i class="fas fa-phone-volume text-[#1F2B6C] text-4xl"></i>
+    <!-- Card 2 -->
+    <router-link to="/doctorsList">
+      <div class="bg-[#BFD2F8] text-blue-900 rounded-lg shadow-lg flex flex-row items-center justify-between p-6">
+        <p class="font-semibold text-lg sm:text-base">Find Doctors</p>
+        <i class="fas fa-user-friends text-[#1F2B6C] text-[40px]"></i>
+      </div>
+    </router-link>
 
-            <p class="font-semibold text-sm sm:text-base">Emergency Call</p>
-        </div>
+    <!-- Card 3 -->
+    <div class="bg-sky-500 text-white rounded-lg shadow-lg flex flex-row items-center justify-between p-6">
+      <p class="font-semibold text-lg sm:text-base">Emergency Call</p>
+      <i class="fas fa-phone-volume text-[#1F2B6C] text-[40px]"></i>
     </div>
+    
+  </div>
 </div>
+
 <section class="py-8 bg-white text-center">
     <!-- Heading -->
     <p class="uppercase text-sky-600 font-bold tracking-wide text-[14px] mb-2">
@@ -73,7 +79,7 @@
 
     <!-- Image -->
     <div class="mt-5">
-        <img src="/images/DoctorsTeam.png" alt="Doctors Group" class="w-full max-w-5xl mx-auto rounded-lg shadow-md " />
+        <img src="/images/DoctorsTeam.png" alt="Doctors Group" class="w-full max-w-5xl mx-auto rounded-lg shadow-md" loading="lazy"/>
 
     </div>
 </section>
@@ -197,8 +203,8 @@
 
         <!-- Right Side Images -->
         <div class="w-full lg:w-1/4 space-y-4">
-            <img src="/images/doctor-patient.jpg" alt="doctor-patient" class="w-full h-48 object-cover rounded-lg shadow-lg" />
-            <img src="/images/doctor-nurses.jpg" alt="doctor-nurses" class="w-full h-48 object-cover rounded-lg shadow-lg" />
+            <img src="/images/doctor-patient.jpg" alt="doctor-patient" class="w-full h-48 object-cover rounded-lg shadow-lg" loading="lazy" />
+            <img src="/images/doctor-nurses.jpg" alt="doctor-nurses" class="w-full h-48 object-cover rounded-lg shadow-lg" loading="lazy"/>
         </div>
     </div>
 </section>
@@ -254,17 +260,15 @@
 
                     <input type="email" placeholder="Email" class="bg-transparent px-3 py-2 placeholder-white focus:outline-none" />
                     <input type="tel" placeholder="Phone" class="bg-transparent px-3 py-2 placeholder-white focus:outline-none" />
-
-                    <input type="text" placeholder="Date" onfocus="(this.type='date')" class="bg-transparent placeholder-white px-3 py-2 focus:outline-none" />
-                    <input type="text" placeholder="Time" onfocus="(this.type='time')" class="bg-transparent placeholder-white px-3 py-2 focus:outline-none" />
-
                     <select class="bg-transparent px-3 py-2 focus:outline-none">
                         <option>Doctor</option>
                     </select>
-                    <select class="bg-transparent px-3 py-2 focus:outline-none">
+                     <select class="bg-transparent px-3 py-2 focus:outline-none">
                         <option>Department</option>
                     </select>
-                </div>
+                    <input type="text" placeholder="Date" onfocus="(this.type='date')" class="bg-transparent placeholder-white px-3 py-2 focus:outline-none" />
+                    <input type="text" placeholder="Time" onfocus="(this.type='time')" class="bg-transparent placeholder-white px-3 py-2 focus:outline-none" />
+                 </div>
 
                 <!-- Message Box -->
                 <textarea placeholder="Message" rows="4" class="w-full bg-transparent placeholder-white px-3 py-2

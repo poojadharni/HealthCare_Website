@@ -23,6 +23,6 @@ import BackToTop from './pages/BackToTop.vue'
 
 <style>
 * {
-  font-family: "Work Sans";
+  font-family: "robot0", sans-serif;
 }
 </style>
